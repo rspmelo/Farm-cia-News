@@ -1,0 +1,5 @@
+{
+  "name": "FarmaNews Hub",
+  "description": "Uma plataforma inteligente para curadoria de notícias farmacêuticas e direitos trabalhistas, integrada ao Telegram via Gemini API.",
+  "requestFramePermissions": []
+}
